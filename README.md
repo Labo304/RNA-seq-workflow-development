@@ -12,32 +12,27 @@
 
 ## Table of Contents
 
-
-
-1. Authors / Contributors
-
-2. Overview
-
-3. DOI / Citation
-
-4. Key Features
-
-5. Modules
-
-6. Novelty & Advantages
-
-7. Installation
-
-8. Example Notebook
-
-9. Example Figures
-
-10. How to Run the Example Notebook
-
-11. Example Datasets
-
-12. Requirements
-
+1. [Authors / Contributors](#authors--contributors)
+2. [Overview](#overview)
+3. [DOI / Citation](#doi--citation)
+4. [Key Features](#key-features)
+   - [Modular Design](#modular-design)
+   - [Built-in Pipelines](#built-in-pipelines)
+   - [Reproducibility & Structured Preprocessing](#reproducibility--structured-preprocessing)
+   - [Multi-Normalization Strategies](#multi-normalization-strategies)
+   - [Safe Data Handling](#safe-data-handling)
+5. [Modules](#modules)
+   - [preprocessing_and_io](#preprocessing_and_io)
+   - [stats_and_data_quality](#stats_and_data_quality)
+   - [filters_and_zeros_control](#filters_and_zeros_control)
+   - [normalization_tools](#normalization_tools)
+6. [Novelty & Advantages](#novelty--advantages)
+7. [Installation](#installation)
+8. [Example Notebook](#example-notebook)
+9. [Example Figures](#example-figures)
+10. [How to Run the Example Notebook](#how-to-run-the-example-notebook)
+11. [Example Datasets](#example-datasets)
+12. [Requirements](#requirements)
 
 
 ---
@@ -390,31 +385,31 @@ This notebook demonstrates:
 
 #### Total Counts Boxplot
 
-![Total Counts Boxplot](./notebooks/figures/total_counts_bplot.jpg)
+![Total Counts Boxplot](./notebooks/figures/total_counts_bplot.png)
 
 
 
 #### Total Counts Report
 
-![Total Counts Report](./notebooks/figures/total_count_report.jpg)
+![Total Counts Report](./notebooks/figures/total_count_report.png)
 
 
 
 #### Counts Distribution Boxplot
 
-![Counts Distribution Boxplot](./notebooks/figures/figures_boxplot.jpg)
+![Counts Distribution Boxplot](./notebooks/figures/figures_boxplot.png)
 
 
 
 #### Counts Distribution Histogram
 
-![Counts Distribution Histogram](./notebooks/figures/figures_histograms.jpg)
+![Counts Distribution Histogram](./notebooks/figures/figures_histograms.png)
 
 
 
 #### Zero Inflation Control
 
-![Zeros Table](./notebooks/figures/zeros_table.jpg)
+![Zeros Table](./notebooks/figures/zeros_table.png)
 
 
 
@@ -428,43 +423,43 @@ This notebook demonstrates:
 
 #### General Statistics Summary
 
-![General Statistics](./notebooks/figures/stats_general.jpg)
+![General Statistics](./notebooks/figures/stats_general.png)
 
 
 
 #### Additional Statistical Metrics
 
-![Extra Metrics](./notebooks/figures/stats_extra_metrics.jpg)
+![Extra Metrics](./notebooks/figures/stats_extra_metrics.png)
 
 
 
 #### Missing Values Heatmap
 
-![Missing Heatmap](./notebooks/figures/missing_heatmap.jpg)
+![Missing Heatmap](./notebooks/figures/missing_heatmap.png)
 
 
 
 #### Missing Values Pie Chart
 
-![Missing Pie](./notebooks/figures/missing_pie.jpg)
+![Missing Pie](./notebooks/figures/missing_pie.png)
 
 
 
 #### Statistical Test Results
 
-![Stat Test Results](./notebooks/figures/stat_test_res.jpg)
+![Stat Test Results](./notebooks/figures/stat_test_res.png)
 
 
 
 #### Variance Homogeneity Test
 
-![Variance Test](./notebooks/figures/var_test.jpg)
+![Variance Test](./notebooks/figures/var_test.png)
 
 
 
 #### Q–Q Plots
 
-![QQ Plot](./notebooks/figures/qq_plot.jpg)
+![QQ Plot](./notebooks/figures/qq_plot.png)
 
 
 
