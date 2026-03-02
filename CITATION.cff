@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Manzone Rodriguez
+    given-names: Clarisa
+    orcid: https://orcid.org/0009-0002-4560-2569
+  - family-names: Angiolini
+    given-names: S. C.
+  - family-names: Sotomayor
+    given-names: C. E.
+  - family-names: Iribarren
+    given-names: P.
+title: "BulkSeq Workflow Tools"
+version: 0.1.1
+date-released: 2026-03-02
+doi: 10.5281/zenodo.18829690
+url: https://zenodo.org/records/18829690
