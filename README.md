@@ -2,7 +2,7 @@
 
 
 
-**Version:** 0.1.0  
+**See the latest release in the Releases section.**
 
 
 
@@ -115,15 +115,15 @@ This makes it suitable for both exploratory analysis and reproducible research w
 
 
 
-Once published on Zenodo, please cite this library as:
+## DOI / Citation
 
+If you use this software, please cite it as:
 
+> Manzone Rodriguez C., Angiolini S.C., Sotomayor C.E., Iribarren P. (2026).  
+> **BulkSeq Workflow Tools.** Zenodo.  
+> https://doi.org/10.5281/zenodo.18829690
 
-> **BulkSeq Workflow Tools** (Version 0.1.0), Zenodo, 2026.  
-
-> DOI: *Pending*
-
-
+This DOI represents all versions of the software. For version-specific citation, please refer to the corresponding GitHub Release.
 
 ---
 
@@ -593,3 +593,4 @@ Install them automatically with:
 ```bash
 pip install -r requirements.txt
 ```
+
