@@ -1,42 +1,8 @@
-\# BulkSeq Workflow Tools
+# BulkSeq Workflow Tools
 
 
 
-\*\*Version:\*\* 0.1.0  
-
-
-
----
-
-
-
-\## Table of Contents
-
-
-
-1\. Authors / Contributors
-
-2\. Overview
-
-3\. DOI / Citation
-
-4\. Key Features
-
-5\. Modules
-
-6\. Novelty \& Advantages
-
-7\. Installation
-
-8\. Example Notebook
-
-9\. Example Figures
-
-10\. How to Run the Example Notebook
-
-11\. Example Datasets
-
-12\. Requirements
+**Version:** 0.1.0  
 
 
 
@@ -44,29 +10,63 @@
 
 
 
-\## Authors / Contributors
+## Table of Contents
 
 
 
-\- \*\*Clarisa Manzone Rodriguez, PhD\*\* – Lead Developer  
+1. Authors / Contributors
+
+2. Overview
+
+3. DOI / Citation
+
+4. Key Features
+
+5. Modules
+
+6. Novelty & Advantages
+
+7. Installation
+
+8. Example Notebook
+
+9. Example Figures
+
+10. How to Run the Example Notebook
+
+11. Example Datasets
+
+12. Requirements
+
+
+
+---
+
+
+
+## Authors / Contributors
+
+
+
+- **Clarisa Manzone Rodriguez, PhD** – Lead Developer  
 
 &nbsp; Facultad de Ciencias Químicas, UNC-CIBICI, CONICET  
 
 
 
-\- \*\*Sofía Carla Angiolini, PhD\*\* – Collaborator  
+- **Sofía Carla Angiolini, PhD** – Collaborator  
 
 &nbsp; Facultad de Ciencias Químicas, UNC-CIBICI, CONICET  
 
 
 
-\- \*\*Claudia Elena Sotomayor, PI\*\* – Collaborator  
+- **Claudia Elena Sotomayor, PI** – Collaborator  
 
 &nbsp; Facultad de Ciencias Químicas, UNC-CIBICI, CONICET  
 
 
 
-\- \*\*Pablo Iribarren, PI\*\* – Project Director  
+- **Pablo Iribarren, PI** – Project Director  
 
 &nbsp; Facultad de Ciencias Químicas, UNC-CIBICI, CONICET  
 
@@ -76,11 +76,11 @@
 
 
 
-\## Overview
+## Overview
 
 
 
-\*\*BulkSeq Workflow Tools\*\* is a modular Python library designed to streamline preprocessing, quality control, normalization, and exploratory analysis of bulk RNA-seq datasets.
+**BulkSeq Workflow Tools** is a modular Python library designed to streamline preprocessing, quality control, normalization, and exploratory analysis of bulk RNA-seq datasets.
 
 
 
@@ -96,15 +96,15 @@ The library combines:
 
 
 
-\- Robust preprocessing tools  
+- Robust preprocessing tools  
 
-\- Data quality diagnostics  
+- Data quality diagnostics  
 
-\- Statistical exploration  
+- Statistical exploration  
 
-\- Flexible normalization strategies  
+- Flexible normalization strategies  
 
-\- Automated pipelines  
+- Automated pipelines  
 
 
 
@@ -116,7 +116,7 @@ This makes it suitable for both exploratory analysis and reproducible research w
 
 
 
-\## DOI / Citation
+## DOI / Citation
 
 
 
@@ -124,33 +124,9 @@ Once published on Zenodo, please cite this library as:
 
 
 
-> \*\*BulkSeq Workflow Tools\*\* (Version 0.1.0), Zenodo, 2026.  
+> **BulkSeq Workflow Tools** (Version 0.1.0), Zenodo, 2026.  
 
-> DOI: \*Pending\*
-
-
-
----
-
-
-
-\## Key Features
-
-
-
-\- Modular design for flexible workflow construction
-
-\- Built-in pipelines for automated analysis
-
-\- Designed for reproducibility and structured preprocessing
-
-\- Compatible with local and cloud environments (including Colab)
-
-\- Supports multiple normalization strategies for method comparison
-
-\- Safe data handling and structured reporting
-
-\- Adaptable to different dataset types beyond RNA-seq
+> DOI: *Pending*
 
 
 
@@ -158,11 +134,35 @@ Once published on Zenodo, please cite this library as:
 
 
 
-\## Modules
+## Key Features
 
 
 
-\### preprocessing\_and\_io
+- Modular design for flexible workflow construction
+
+- Built-in pipelines for automated analysis
+
+- Designed for reproducibility and structured preprocessing
+
+- Compatible with local and cloud environments (including Colab)
+
+- Supports multiple normalization strategies for method comparison
+
+- Safe data handling and structured reporting
+
+- Adaptable to different dataset types beyond RNA-seq
+
+
+
+---
+
+
+
+## Modules
+
+
+
+### preprocessing_and_io
 
 Utilities for loading, inspecting, preprocessing, and saving datasets.
 
@@ -170,17 +170,17 @@ Utilities for loading, inspecting, preprocessing, and saving datasets.
 
 Includes:
 
-\- Automatic file type and delimiter detection
+- Automatic file type and delimiter detection
 
-\- Structured dataset summaries
+- Structured dataset summaries
 
-\- Column renaming and normalization
+- Column renaming and normalization
 
-\- Column reordering tools
+- Column reordering tools
 
-\- Safe incremental saving (CSV, TSV, Excel, Parquet)
+- Safe incremental saving (CSV, TSV, Excel, Parquet)
 
-\- Google Colab environment detection and Drive mounting
+- Google Colab environment detection and Drive mounting
 
 
 
@@ -188,7 +188,7 @@ Includes:
 
 
 
-\### stats\_and\_data\_quality
+### stats_and_data_quality
 
 Tools for dataset exploration, diagnostics, and missing data handling.
 
@@ -196,17 +196,17 @@ Tools for dataset exploration, diagnostics, and missing data handling.
 
 Includes:
 
-\- Numeric and categorical summaries
+- Numeric and categorical summaries
 
-\- Duplicate detection
+- Duplicate detection
 
-\- Missing value visualization (barplots, pie charts, heatmaps, matrices)
+- Missing value visualization (barplots, pie charts, heatmaps, matrices)
 
-\- Pattern exploration for missing data
+- Pattern exploration for missing data
 
-\- Replicate-aware filtering
+- Replicate-aware filtering
 
-\- Imputation strategies (mean, median, mode, zero, KNN)
+- Imputation strategies (mean, median, mode, zero, KNN)
 
 
 
@@ -214,7 +214,7 @@ Includes:
 
 
 
-\### filters\_and\_zeros\_control
+### filters_and_zeros_control
 
 Quality control and filtering toolkit for high-throughput datasets.
 
@@ -222,17 +222,17 @@ Quality control and filtering toolkit for high-throughput datasets.
 
 Includes:
 
-\- Total counts per sample statistics
+- Total counts per sample statistics
 
-\- Detection of low-count or outlier samples
+- Detection of low-count or outlier samples
 
-\- Publication-ready visualizations
+- Publication-ready visualizations
 
-\- Sparsity and zero-inflation analysis
+- Sparsity and zero-inflation analysis
 
-\- Normality and variance checks
+- Normality and variance checks
 
-\- Feature filtering based on expression thresholds
+- Feature filtering based on expression thresholds
 
 
 
@@ -240,7 +240,7 @@ Includes:
 
 
 
-\### normalization\_tools
+### normalization_tools
 
 Normalization and transformation methods for count-based datasets.
 
@@ -248,41 +248,19 @@ Normalization and transformation methods for count-based datasets.
 
 Includes:
 
-\- CPM normalization
+- CPM normalization
 
-\- FPKM and TPM calculation
+- FPKM and TPM calculation
 
-\- Log transformation
+- Log transformation
 
-\- Row-wise Z-score scaling
+- Row-wise Z-score scaling
 
-\- DESeq2-based normalization (PyDESeq2)
+- DESeq2-based normalization (PyDESeq2)
 
-\- Metadata construction for DESeq2 workflows
+- Metadata construction for DESeq2 workflows
 
-\- Preservation of non-count metadata columns
-
-
-
----
-
-
-
-\## Novelty \& Advantages
-
-
-
-\- \*\*Focus on data curation\*\* — Designed to solve the most time-consuming stage of analysis pipelines.
-
-\- \*\*Normalization comparison framework\*\* — Easily test different normalization methods to determine which best fits your dataset.
-
-\- \*\*Pipeline-ready architecture\*\* — Functions can be used individually or as automated workflows.
-
-\- \*\*Reproducibility-first design\*\* — Structured outputs, deterministic processing, and clear reporting.
-
-\- \*\*Highly modular\*\* — Users can integrate only the components they need.
-
-\- \*\*Cross-dataset compatibility\*\* — Works with RNA-seq and any structured tabular data with minimal adaptation.
+- Preservation of non-count metadata columns
 
 
 
@@ -290,11 +268,33 @@ Includes:
 
 
 
-\## Installation
+## Novelty & Advantages
 
 
 
-\*\*Note:\*\* Python 3.11 or higher is recommended.
+- **Focus on data curation** — Designed to solve the most time-consuming stage of analysis pipelines.
+
+- **Normalization comparison framework** — Easily test different normalization methods to determine which best fits your dataset.
+
+- **Pipeline-ready architecture** — Functions can be used individually or as automated workflows.
+
+- **Reproducibility-first design** — Structured outputs, deterministic processing, and clear reporting.
+
+- **Highly modular** — Users can integrate only the components they need.
+
+- **Cross-dataset compatibility** — Works with RNA-seq and any structured tabular data with minimal adaptation.
+
+
+
+---
+
+
+
+## Installation
+
+
+
+**Note: ** Python 3.11 or higher is recommended.
 
 
 
@@ -328,7 +328,7 @@ Example:
 
 ```bash
 
-git clone https://github.com/clarisamanzone/bulkseq\_workflow\_tools.git
+git clone https://github.com/clarisamanzone/bulkseq_workflow_tools.git
 
 ```
 
@@ -338,7 +338,7 @@ git clone https://github.com/clarisamanzone/bulkseq\_workflow\_tools.git
 
 
 
-\## Example Notebook
+## Example Notebook
 
 
 
@@ -346,7 +346,7 @@ A complete example notebook is included:
 
 
 
-\- `notebooks/example\_notebook.ipynb`
+- `notebooks/example_notebook.ipynb`
 
 
 
@@ -354,17 +354,17 @@ This notebook demonstrates:
 
 
 
-\- Dataset loading and preprocessing
+- Dataset loading and preprocessing
 
-\- Data quality diagnostics
+- Data quality diagnostics
 
-\- Filtering strategies
+- Filtering strategies
 
-\- Multiple normalization approaches
+- Multiple normalization approaches
 
-\- Comparison of normalization outputs
+- Comparison of normalization outputs
 
-\- Preparation for downstream analyses
+- Preparation for downstream analyses
 
 
 
@@ -376,7 +376,7 @@ This notebook demonstrates:
 
 
 
-\## Example Figures
+## Example Figures
 
 
 
@@ -384,87 +384,37 @@ This notebook demonstrates:
 
 
 
-\### Filtering \& Quality Control 
+### Filtering & Quality Control 
 
 
 
-\#### Total Counts Boxplot
+#### Total Counts Boxplot
 
-!\[Total Counts Boxplot](./notebooks/figures/total\_counts\_bplot.jpg)
-
-
-
-\#### Total Counts Report
-
-!\[Total Counts Report](./notebooks/figures/total\_count\_report.jpg)
+![Total Counts Boxplot](./notebooks/figures/total_counts_bplot.jpg)
 
 
 
-\#### Counts Distribution Boxplot
+#### Total Counts Report
 
-!\[Counts Distribution Boxplot](./notebooks/figures/figures\_boxplot.jpg)
-
-
-
-\#### Counts Distribution Histogram
-
-!\[Counts Distribution Histogram](./notebooks/figures/figures\_histograms.jpg)
+![Total Counts Report](./notebooks/figures/total_count_report.jpg)
 
 
 
-\#### Zero Inflation Control
+#### Counts Distribution Boxplot
 
-!\[Zeros Table](./notebooks/figures/zeros\_table.jpg)
-
-
-
----
+![Counts Distribution Boxplot](./notebooks/figures/figures_boxplot.jpg)
 
 
 
-\### Statistics \& Data Quality 
+#### Counts Distribution Histogram
+
+![Counts Distribution Histogram](./notebooks/figures/figures_histograms.jpg)
 
 
 
-\#### General Statistics Summary
+#### Zero Inflation Control
 
-!\[General Statistics](./notebooks/figures/stats\_general.jpg)
-
-
-
-\#### Additional Statistical Metrics
-
-!\[Extra Metrics](./notebooks/figures/stats\_extra\_metrics.jpg)
-
-
-
-\#### Missing Values Heatmap
-
-!\[Missing Heatmap](./notebooks/figures/missing\_heatmap.jpg)
-
-
-
-\#### Missing Values Pie Chart
-
-!\[Missing Pie](./notebooks/figures/missing\_pie.jpg)
-
-
-
-\#### Statistical Test Results
-
-!\[Stat Test Results](./notebooks/figures/stat\_test\_res.jpg)
-
-
-
-\#### Variance Homogeneity Test
-
-!\[Variance Test](./notebooks/figures/var\_test.jpg)
-
-
-
-\#### Q–Q Plots
-
-!\[QQ Plot](./notebooks/figures/qq\_plot.jpg)
+![Zeros Table](./notebooks/figures/zeros_table.jpg)
 
 
 
@@ -472,7 +422,57 @@ This notebook demonstrates:
 
 
 
-\### Notes
+### Statistics & Data Quality 
+
+
+
+#### General Statistics Summary
+
+![General Statistics](./notebooks/figures/stats_general.jpg)
+
+
+
+#### Additional Statistical Metrics
+
+![Extra Metrics](./notebooks/figures/stats_extra_metrics.jpg)
+
+
+
+#### Missing Values Heatmap
+
+![Missing Heatmap](./notebooks/figures/missing_heatmap.jpg)
+
+
+
+#### Missing Values Pie Chart
+
+![Missing Pie](./notebooks/figures/missing_pie.jpg)
+
+
+
+#### Statistical Test Results
+
+![Stat Test Results](./notebooks/figures/stat_test_res.jpg)
+
+
+
+#### Variance Homogeneity Test
+
+![Variance Test](./notebooks/figures/var_test.jpg)
+
+
+
+#### Q–Q Plots
+
+![QQ Plot](./notebooks/figures/qq_plot.jpg)
+
+
+
+---
+
+
+
+### Notes
 
 
 
@@ -486,11 +486,11 @@ They demonstrate diagnostic capabilities, quality control tools, statistical tes
 
 
 
-\## How to Run the Example Notebook
+## How to Run the Example Notebook
 
 
 
-1\. Clone repository
+1. Clone repository
 
 
 
@@ -504,7 +504,7 @@ cd "Library development"
 
 
 
-2\. Install dependencies
+2. Install dependencies
 
 
 
@@ -516,19 +516,19 @@ pip install -r requirements.txt
 
 
 
-3\. Open notebook
+3. Open notebook
 
 
 
-\- Jupyter Notebook
+- Jupyter Notebook
 
-\- JupyterLab
+- JupyterLab
 
-\- Google Colab
+- Google Colab
 
 
 
-4\. Run all cells sequentially.
+4. Run all cells sequentially.
 
 
 
@@ -540,13 +540,13 @@ No path modification is required.
 
 
 
-\## Example Datasets
+## Example Datasets
 
 
 
 The example datasets included in this repository are derived from the publicly available GEO dataset  
 
-\*\*GSE109297\*\*
+**GSE109297**
 
 
 
@@ -554,23 +554,23 @@ For demonstration purposes:
 
 
 
-\- Only 200 genes were selected
+- Only 200 genes were selected
 
-\- Values were modified internally by adding noise
+- Values were modified internally by adding noise
 
-\- Data does not reflect original biological results
-
-
-
-These datasets are provided \*\*only to demonstrate library functionality\*\*.
+- Data does not reflect original biological results
 
 
 
-\*\*Original study citation:\*\*  
+These datasets are provided **only to demonstrate library functionality**.
+
+
+
+**Original study citation:**  
 
 Qian J et al.  
 
-\*TLR2 Promotes Glioma Immune Evasion by Downregulating MHC Class II Molecules in Microglia.\*
+*TLR2 Promotes Glioma Immune Evasion by Downregulating MHC Class II Molecules in Microglia.*
 
 
 
