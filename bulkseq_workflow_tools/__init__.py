@@ -16,4 +16,5 @@ and normalization of RNA-seq count data. It includes functions to:
 # Optional: package version
 # -------------------------------
 
-__version__ = "0.1.0"
+
+__version__ = "0.1.1"
