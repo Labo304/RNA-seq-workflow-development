@@ -111,9 +111,6 @@ This makes it suitable for both exploratory analysis and reproducible research w
 
 
 
-## DOI / Citation
-
-
 
 ## DOI / Citation
 
@@ -593,4 +590,5 @@ Install them automatically with:
 ```bash
 pip install -r requirements.txt
 ```
+
 
