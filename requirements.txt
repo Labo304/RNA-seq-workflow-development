@@ -1,0 +1,51 @@
+# ============================
+# Requirements for bulkseq_workflow_tools
+# ============================
+
+# This library and notebook require:
+# - Python >= 3.10
+# - pip (Python package installer)
+#
+# Install dependencies with:
+# pip install -r requirements.txt
+
+
+# ============================
+# Core data handling
+# ============================
+pandas==3.0.1
+numpy==2.4.2
+
+
+# ============================
+# Visualization
+# ============================
+matplotlib==3.10.8
+seaborn==0.13.2
+missingno==0.5.2
+
+
+# ============================
+# Statistics / Modeling
+# ============================
+scipy==1.17.1
+scikit_learn==1.8.0
+
+
+# ============================
+# RNA-seq specific
+# ============================
+pydeseq2==0.5.4
+
+
+# ============================
+# File handling / system tools
+# ============================
+python_magic==0.4.27
+protobuf==7.34.0
+
+
+# ============================
+# Interactive environments
+# ============================
+ipython==8.12.3
